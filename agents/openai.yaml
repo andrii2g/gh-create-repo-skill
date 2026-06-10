@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Repo Init"
+  short_description: "Create a GitHub repo from the current folder"
+  default_prompt: "Use $gh-create-repo to create a new public GitHub repository named <repo-name> under <github-username> and initialize the current folder as its root."
